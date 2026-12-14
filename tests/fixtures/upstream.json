@@ -1,0 +1,270 @@
+{
+  "note": "Copied from the MIT-licensed repositories named below. Rebuild with tools/make_fixtures.py.",
+  "provably-fair-verifier": {
+    "commit": "d59b8f80cc0fa19419d64d11310d0a9a388fadcd",
+    "file": "test/vectors.json",
+    "sha256": [
+      {
+        "input": "demo-verifier-server-seed",
+        "hex": "0b6daf4d5e04b40f3b4eafb22a21d79b925867843dde6230146f79c8c31d18a5"
+      },
+      {
+        "input": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "hex": "98adb148b0591bcc2db352cfb17ff504536f27e505c10494fcbde944e77544d6"
+      }
+    ],
+    "bets": [
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 0,
+        "firstUint32": 371352137
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 1,
+        "firstUint32": 2885357083
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 2,
+        "firstUint32": 3660131198
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 99,
+        "firstUint32": 4067451059
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 0,
+        "firstUint32": 2064374625
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 1,
+        "firstUint32": 2917068394
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 2,
+        "firstUint32": 1631839826
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 99,
+        "firstUint32": 461397940
+      }
+    ]
+  },
+  "provably-fair-algorithm": {
+    "commit": "145ce9f45cc1f50fbdcba70336d66f6524e22f5a",
+    "file": "vectors/vectors.json",
+    "commitments": [
+      {
+        "serverSeed": "algorithm-reference-server-seed",
+        "sha256": "fc553cac61042c600b16de56567fcb69cbed99c9a7521f2ccf231fbfc22f5906"
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "sha256": "0b6daf4d5e04b40f3b4eafb22a21d79b925867843dde6230146f79c8c31d18a5"
+      },
+      {
+        "serverSeed": "demo-games-server-seed",
+        "sha256": "392454757e38b001fa5c24101842f4825334f4459d4190d97b6c1a9648d05f7b"
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "sha256": "98adb148b0591bcc2db352cfb17ff504536f27e505c10494fcbde944e77544d6"
+      }
+    ],
+    "bets": [
+      {
+        "serverSeed": "algorithm-reference-server-seed",
+        "clientSeed": "algorithm-reference-client-seed",
+        "nonce": 0,
+        "digest0": "22ecf0c7b57184d6569f5ac485268f7605772dc8744f87bdb7d8c5cc8d7ebda7",
+        "firstUint32": 585953479,
+        "crashEdge1": "1.14",
+        "crashEdge3": "1.12"
+      },
+      {
+        "serverSeed": "algorithm-reference-server-seed",
+        "clientSeed": "algorithm-reference-client-seed",
+        "nonce": 1,
+        "digest0": "76a4fcce60de913970a71870ee54c0d0033e53e2e086a729373b47401d658a49",
+        "firstUint32": 1990524110,
+        "crashEdge1": "1.84",
+        "crashEdge3": "1.80"
+      },
+      {
+        "serverSeed": "algorithm-reference-server-seed",
+        "clientSeed": "algorithm-reference-client-seed",
+        "nonce": 2,
+        "digest0": "075528b09f805a2d17a07cde5143d2e3728f8571dfa580835f171d36c72827ce",
+        "firstUint32": 123021488,
+        "crashEdge1": "1.01",
+        "crashEdge3": "1.00"
+      },
+      {
+        "serverSeed": "algorithm-reference-server-seed",
+        "clientSeed": "algorithm-reference-client-seed",
+        "nonce": 99,
+        "digest0": "e01594413c783013892fbae58150449ca3442cb50306150087de2f44691c501f",
+        "firstUint32": 3759510593,
+        "crashEdge1": "7.94",
+        "crashEdge3": "7.78"
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 0,
+        "digest0": "1622624932311758029e289484ef8383a5d691b97f9d5dafbed362b8f7624e3e",
+        "firstUint32": 371352137,
+        "crashEdge1": "1.08",
+        "crashEdge3": "1.06"
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 1,
+        "digest0": "abfb0e1b7d64b7ae953dc34a1e27e471a194644823957bc18adeaaebd1ca8d15",
+        "firstUint32": 2885357083,
+        "crashEdge1": "3.01",
+        "crashEdge3": "2.95"
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 2,
+        "digest0": "da292b7e6d1e418f05a14b0044a3ab69a5cd157b2c5cc9c1464410f6fa461a59",
+        "firstUint32": 3660131198,
+        "crashEdge1": "6.69",
+        "crashEdge3": "6.56"
+      },
+      {
+        "serverSeed": "demo-verifier-server-seed",
+        "clientSeed": "demo-verifier-client-seed",
+        "nonce": 99,
+        "digest0": "f27060b32a4cba87916a000ec937a3b3257e2e95960106a59880ab1a9b3ab2ec",
+        "firstUint32": 4067451059,
+        "crashEdge1": "18.68",
+        "crashEdge3": "18.31"
+      },
+      {
+        "serverSeed": "demo-games-server-seed",
+        "clientSeed": "demo-games-client-seed",
+        "nonce": 0,
+        "digest0": "099ea2af537c41e683f08475fc9432e00c733ab496a81e86eed5599edc07b1a6",
+        "firstUint32": 161391279,
+        "crashEdge1": "1.02",
+        "crashEdge3": "1.00"
+      },
+      {
+        "serverSeed": "demo-games-server-seed",
+        "clientSeed": "demo-games-client-seed",
+        "nonce": 1,
+        "digest0": "3acfda5e9fbc046107c6450b2e7b770894599836ba840550bf3ac2cad8698582",
+        "firstUint32": 986700382,
+        "crashEdge1": "1.28",
+        "crashEdge3": "1.25"
+      },
+      {
+        "serverSeed": "demo-games-server-seed",
+        "clientSeed": "demo-games-client-seed",
+        "nonce": 2,
+        "digest0": "670f0171b99be2ddea4683f5e4a0bd66f7e19b9e63a3b35c8ef7913488c814d3",
+        "firstUint32": 1729036657,
+        "crashEdge1": "1.65",
+        "crashEdge3": "1.62"
+      },
+      {
+        "serverSeed": "demo-games-server-seed",
+        "clientSeed": "demo-games-client-seed",
+        "nonce": 99,
+        "digest0": "d8e4e8277f95676bbd3de4a173e991606cbded3edfd678ab176be0a6749bbe61",
+        "firstUint32": 3638880295,
+        "crashEdge1": "6.48",
+        "crashEdge3": "6.34"
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 0,
+        "digest0": "7b0bdb615a4db5aa1402786dfda8aabf5a9dacc3e5ce12f9952296f4174680d0",
+        "firstUint32": 2064374625,
+        "crashEdge1": "1.90",
+        "crashEdge3": "1.86"
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 1,
+        "digest0": "addeee6a40cb552d36f2e644bbcdc98ce16a226215f1a75148194153060997c8",
+        "firstUint32": 2917068394,
+        "crashEdge1": "3.08",
+        "crashEdge3": "3.02"
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 2,
+        "digest0": "6143e6525db858a03d2704281f7b57cddc97711918acf6c6777e19d07a7897f8",
+        "firstUint32": 1631839826,
+        "crashEdge1": "1.59",
+        "crashEdge3": "1.56"
+      },
+      {
+        "serverSeed": "4f1c0a9e3b7d52c86e0f9a1b2c3d4e5f",
+        "clientSeed": "my lucky client seed",
+        "nonce": 99,
+        "digest0": "1b805fb4968c16bebdc2d9aa15e984fee8dff2e7f015501b9bf543f3af03ec9f",
+        "firstUint32": 461397940,
+        "crashEdge1": "1.10",
+        "crashEdge3": "1.08"
+      }
+    ]
+  },
+  "crash-game": {
+    "commit": "9cf7c840ec93b07afa359656a72f95a510228193",
+    "file": "README.md, demo chain",
+    "secret": "crash-game-readme-demo",
+    "rounds": 1000,
+    "salt": "readme-demo-salt",
+    "terminator": "3b9df4f2e6792ae82c49132312f7f99dfa458f8121e583483b18570a97324cd8",
+    "firstRounds": [
+      {
+        "round": 1,
+        "crash": "1.01x",
+        "hash": "8947015bd5e5743378c9039e214e0ad2e32aad999f262f2edf515321aa3b0e98"
+      },
+      {
+        "round": 2,
+        "crash": "4.53x",
+        "hash": "9af4f969b7dedc54347d9278f180506fdb3d8ff4a12788d91b39af2d99a52e53"
+      },
+      {
+        "round": 3,
+        "crash": "3.21x",
+        "hash": "ae4e522d65e66ac4e866a21b8cc84e08da2106b7207246935abf4105e4acba62"
+      },
+      {
+        "round": 4,
+        "crash": "1.53x",
+        "hash": "1b245e48eeff28f9c53981089d4931f4ea26721c52c148654aa28540e9734614"
+      },
+      {
+        "round": 5,
+        "crash": "1.97x",
+        "hash": "1e8c304d7043b19856eed70b03b8d5ed00512c2298f25d935c049193e5825e18"
+      }
+    ]
+  }
+}

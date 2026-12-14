@@ -1,0 +1,11 @@
+# private operator state: never commit
+secret.json
+pf-state/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/

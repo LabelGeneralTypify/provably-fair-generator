@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provably-fair-generator"
+version = "1.0.0"
+description = "Provably fair generator: server seeds, SHA-256 hash chains and commitment files for an operator-side demo."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["click>=8.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+pfgen = "pfgen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
